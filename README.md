@@ -34,8 +34,9 @@ other Open Plugins hosts.
 
 ### Cursor
 
-One click from the [cursor.directory listing](https://cursor.directory/plugins/alphai)
-("Add to Cursor"), or add manually to `~/.cursor/mcp.json` (global) or
+One click from the [Grok Build Directory listing](https://grok-build.directory/plugins/alphai)
+(formerly cursor.directory): the "Add to Grok Build" button on its MCP Server tab
+is a Cursor install link. Or add manually to `~/.cursor/mcp.json` (global) or
 `<project>/.cursor/mcp.json`:
 
 ```json
