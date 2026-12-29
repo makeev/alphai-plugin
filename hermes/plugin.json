@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "alphai",
+  "version": "1.0.0",
+  "description": "AI-enriched stock news, SEC filings, Form 4 insider trades, earnings reads and the macro calendar for your agent. Read-only. Research only, no trading and no investment advice.",
+  "author": { "name": "AlphAI", "email": "info@alphai.io", "url": "https://alphai.io" },
+  "homepage": "https://alphai.io/mcp?utm_source=hermes&utm_medium=marketplace#hermes",
+  "repository": "https://github.com/makeev/alphai-plugin",
+  "license": "MIT",
+  "keywords": ["stocks", "financial-news", "sec-filings", "insider-trading", "earnings", "mcp"]
+}
